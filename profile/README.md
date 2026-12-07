@@ -28,15 +28,23 @@ Public intake should not include GDS, OASIS, netlists, RTL, source code, PDK fil
 
 MST is not a wafer foundry and does not manufacture wafers directly. Availability, pricing, PDK access, schedule, package/test scope and manufacturing route are confirmed case by case through the appropriate review path.
 
-## Public Tools
+## Public Tools & Cloud CAD Workbench
 
-The main public repository is:
+Public open-source repositories:
 
-- [mst-sg/mpw-tools](https://github.com/mst-sg/mpw-tools) - browser tools for MPW readiness, no-GDS RFQ preparation, local GDSII metadata inspection, PDK/NDA checklists, P&ID intake and BOM/RFQ cleanup.
+- [mst-sg/mechanical-design-tools](https://github.com/mst-sg/mechanical-design-tools) - MIT-licensed browser tools for drawing-to-BOM extraction, BOM revision comparison, title block registers, P&ID tag checks, and delivery package verification ([live directory](https://mst-us.ai/tools/)).
+- [mst-sg/mpw-tools](https://github.com/mst-sg/mpw-tools) - browser tools for MPW readiness, no-GDS RFQ preparation, local GDSII metadata inspection, PDK/NDA checklists, P&ID intake and BOM/RFQ cleanup ([live directory](https://mst-sg.com/tools/)).
 
-Live tool directory:
+### MST AI Engineer Cloud (`app.mst-us.ai`)
 
-- https://mst-sg.com/tools/
+Self-serve browser CAD & BIM workbench for non-confidential evaluation and quick commercial conversions (free online 3D preview & inspection, pay-per-export starting at $2.99):
+
+- **2D CAD to Editable 3D STEP/IFC**: Convert orthographic 2D DXF/DWG drawings into B-Rep solid STEP models with deterministic OpenCASCADE HLR projection verification — https://app.mst-us.ai/2d-to-3d
+- **Library-Driven 3D STEP Assembly**: Bind standard catalog fittings or upload your own `.step`/`.stp` part library to assemble matched components with OpenCASCADE port geometry — https://app.mst-us.ai/2d-to-3d/library-driven-assembly
+- **Equipment Envelope & Revit Clearance Pack**: Convert multi-view vendor equipment drawings into BIM/IFC/Revit clearance envelopes and MEP connection zones — https://app.mst-us.ai/2d-to-3d/revit-equipment-clearance-zone
+- **Visual 2D Drawing Revision Diff**: Pixel-accurate overlay comparison and fake-dimension inspection for PDF/DXF/DWG revisions — https://app.mst-us.ai/drawing-diff
+
+*(For confidential production drawings, ITAR/NDA projects, or private PDM/ERP part libraries, deploy the Enterprise On-Premise edition via NeuroBox D.)*
 
 MPW service overview:
 
@@ -63,6 +71,8 @@ Product page:
 
 ## Contact
 
+- Cloud CAD Workbench: https://app.mst-us.ai/
+- US Engineering Site: https://mst-us.ai/
 - Website: https://mst-sg.com/
 - Store / RFQ: https://mstchip.com/
 - Email: sales@mst-sg.com
