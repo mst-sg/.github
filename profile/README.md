@@ -32,6 +32,7 @@ MST is not a wafer foundry and does not manufacture wafers directly. Availabilit
 
 Public open-source repositories:
 
+- [mst-sg/mst-cad-mcp](https://github.com/mst-sg/mst-cad-mcp) - MIT-licensed MCP server for mechanical CAD: offline DXF/STEP metadata inspection plus 2D DXF/DWG → 3D B-Rep STEP preview, library assembly & drawing diff via [app.mst-us.ai](https://app.mst-us.ai/2d-to-3d).
 - [mst-sg/mechanical-design-tools](https://github.com/mst-sg/mechanical-design-tools) - MIT-licensed browser tools for drawing-to-BOM extraction, BOM revision comparison, title block registers, P&ID tag checks, and delivery package verification ([live directory](https://mst-us.ai/tools/)).
 - [mst-sg/mpw-tools](https://github.com/mst-sg/mpw-tools) - browser tools for MPW readiness, no-GDS RFQ preparation, local GDSII metadata inspection, PDK/NDA checklists, P&ID intake and BOM/RFQ cleanup ([live directory](https://mst-sg.com/tools/)).
 
