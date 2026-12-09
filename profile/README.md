@@ -35,7 +35,7 @@ Public open-source repositories:
 - [mst-sg/mst-cad-mcp](https://github.com/mst-sg/mst-cad-mcp) - MIT-licensed MCP server for mechanical CAD: offline DXF/STEP metadata inspection plus 2D DXF/DWG → 3D B-Rep STEP preview, library assembly & drawing diff via [app.mst-us.ai](https://app.mst-us.ai/2d-to-3d).
 - [mst-sg/mechanical-design-tools](https://github.com/mst-sg/mechanical-design-tools) - MIT-licensed browser tools for drawing-to-BOM extraction, BOM revision comparison, title block registers, P&ID tag checks, and delivery package verification ([live directory](https://mst-us.ai/tools/)).
 - [mst-sg/mpw-tools](https://github.com/mst-sg/mpw-tools) - browser tools for MPW readiness, no-GDS RFQ preparation, local GDSII metadata inspection, PDK/NDA checklists, P&ID intake and BOM/RFQ cleanup ([live directory](https://mst-sg.com/tools/)).
-- [mst-sg/semiconductor-prototyping-reference](https://github.com/mst-sg/semiconductor-prototyping-reference) - CC-BY-4.0 open engineering reference tables (Markdown + CSV) for open-cavity IC packages, matching lids & QFN/QFP test sockets ([empty IC packages](https://mstchip.com/store/empty-ic-packages)), 569 datasheet-screened molded power inductor cross-references ([alternatives](https://mstchip.com/alternatives)), AS568 FFKM/FKM semiconductor O-rings ([catalog](https://mstchip.com/store/as568-o-rings)), and monocrystalline silicon plasma-etch & diffusion furnace parts ([silicon parts](https://mstchip.com/store/silicon-parts)).
+- [mst-sg/semiconductor-prototyping-reference](https://github.com/mst-sg/semiconductor-prototyping-reference) ([Web Portal](https://mst-sg.github.io/semiconductor-prototyping-reference/)) - CC-BY-4.0 open engineering reference tables (Markdown + CSV) for [ALNP & ALNC open-cavity IC packages](https://mstchip.com/store/empty-ic-packages), [Kovar & ceramic IC package lids](https://mstchip.com/store/ic-package-lids), [QFN/QFP test & burn-in sockets](https://mstchip.com/store/ic-test-sockets), 569 datasheet-screened molded power inductor cross-references ([alternatives](https://mstchip.com/alternatives)), [SECS/GEM PLC gateways](https://mstchip.com/store/secs-gem-interface-hardware), [AS568 FFKM/FKM semiconductor O-rings](https://mstchip.com/store/as568-o-rings), and [monocrystalline silicon chamber parts](https://mstchip.com/store/silicon-parts).
 
 ### MST AI Engineer Cloud (`app.mst-us.ai`)
 
@@ -78,5 +78,5 @@ Product page:
 - Website: https://mst-sg.com/
 - Store / RFQ: https://mstchip.com/
 - Email: sales@mst-sg.com
-- LinkedIn: https://www.linkedin.com/company/moore-solution/
+- LinkedIn: https://www.linkedin.com/company/mst-sg/
 
