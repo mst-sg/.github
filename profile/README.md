@@ -84,5 +84,6 @@ Product page:
 - Store / RFQ: https://mstchip.com/
 - Email: sales@mst-sg.com
 - LinkedIn: https://www.linkedin.com/company/mst-sg/
+- Hugging Face: https://huggingface.co/mst-sg/MST-BRepA-v5-MechAware
 - Crunchbase: https://www.crunchbase.com/organization/moore-solution-technology
 
